@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "counts": {
+    "sentences": 1770,
+    "documents": 5,
+    "glossary": 368
+  },
+  "sha256": {
+    "documents.parquet": "9c8fb8fcb438fca160e852d3e0f25e3398921d9af00b9c35e46d1eb3726c9573",
+    "glossary.parquet": "95b2e06f4fc81082b776353571a7578a76d564c54cfd51dbc4c92858df8acb07",
+    "sentences.parquet": "60580696d159d23a3063462d68dca97d397f7a8f6e7a0b5e41224ab4166d8a18"
+  }
+}
